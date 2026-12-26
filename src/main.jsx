@@ -52,7 +52,7 @@ const certifications = [
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [photo, setPhoto] = useState("");
+  const [photo, setPhoto] = useState("/profile.jpg");
   const nav = [["About", "#about"], ["Skills", "#skills"], ["Projects", "#projects"], ["Experience", "#experience"], ["NCC", "#leadership"], ["Contact", "#contact"]];
   const closeMenu = () => setMenuOpen(false);
 
